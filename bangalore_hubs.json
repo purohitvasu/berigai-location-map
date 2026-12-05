@@ -1,0 +1,15 @@
+{
+  "_note": "Fixed destination hubs used for connectivity/travel-time analysis. Coordinates are approximate landmark points; edit or add freely. A hub is used only if it lies within max_km of the subject location.",
+  "city_centre": {"name": "Bengaluru centre (Vidhana Soudha)", "lat": 12.9796, "lon": 77.5907},
+  "hubs": [
+    {"name": "Kempegowda Intl Airport (KIA)", "lat": 13.1989, "lon": 77.7068, "type": "airport", "max_km": 200},
+    {"name": "MG Road (CBD)", "lat": 12.9755, "lon": 77.6067, "type": "cbd", "max_km": 200},
+    {"name": "KSR Bengaluru City Rly Stn (Majestic)", "lat": 12.9781, "lon": 77.5695, "type": "rail", "max_km": 120},
+    {"name": "Whitefield (ITPL)", "lat": 12.9857, "lon": 77.7370, "type": "employment", "max_km": 60},
+    {"name": "Electronic City (Phase 1)", "lat": 12.8452, "lon": 77.6602, "type": "employment", "max_km": 60},
+    {"name": "Manyata Tech Park", "lat": 13.0475, "lon": 77.6205, "type": "employment", "max_km": 60},
+    {"name": "Outer Ring Road (Marathahalli)", "lat": 12.9569, "lon": 77.7011, "type": "employment", "max_km": 60},
+    {"name": "Hebbal Flyover", "lat": 13.0358, "lon": 77.5970, "type": "junction", "max_km": 60},
+    {"name": "Silk Board Junction", "lat": 12.9177, "lon": 77.6238, "type": "junction", "max_km": 60}
+  ]
+}
