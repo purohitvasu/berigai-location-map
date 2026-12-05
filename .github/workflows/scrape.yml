@@ -1,0 +1,27 @@
+name: Scrape location data
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: OpenStreetMap roads, schools, hospitals, routes
+        run: |
+          mkdir -p out
+          python fetch_location_data.py --lat 12.832839 --lon 78.030790 --radius 20 --hubs bangalore_hubs.json --out out/osm.json || echo "OSM fetch failed"
+      - name: Web sweep for farmland and plotted projects
+        run: python scrape.py --lat 12.832839 --lon 78.030790 --out out/scraped.json
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/
+          git commit -m "Scraped data $(date -u +%F)" || echo "nothing to commit"
+          git push
