@@ -1,0 +1,779 @@
+{
+ "site": [
+  12.832839,
+  78.03079
+ ],
+ "generated": "2026-12-05 12:01 UTC",
+ "villages": {
+  "Berigai": {
+   "lat": 12.7508548,
+   "lon": 77.8859374,
+   "display": "VCC - Muthali - Palavanapalli - Bagalur to Berigai Road, Hosur, Krishnagiri, Tamil Nadu, 635109, India",
+   "route": {
+    "km": 27.45,
+    "min": 31.7
+   }
+  },
+  "Athimugam": {
+   "lat": 12.7537844,
+   "lon": 77.9749918,
+   "display": "Athimugam, Shoolagiri, Krishnagiri, Tamil Nadu, 635105, India",
+   "route": {
+    "km": 15.35,
+    "min": 23.3
+   }
+  },
+  "Mudisadanapalli": null,
+  "Selvankoddi": null,
+  "Shoolagiri": {
+   "lat": 12.7060333,
+   "lon": 78.0094635,
+   "display": "Shoolagiri, Krishnagiri, Tamil Nadu, India",
+   "route": {
+    "km": 21.03,
+    "min": 34.5
+   }
+  },
+  "Bagalur": {
+   "lat": 12.8310442,
+   "lon": 77.865842,
+   "display": "Bagalur, Hosur, Krishnagiri, Tamil Nadu, 635103, India",
+   "route": {
+    "km": 24.52,
+    "min": 27.2
+   }
+  },
+  "Kamasamudra": {
+   "lat": 12.8342688,
+   "lon": 76.1844783,
+   "display": "Kamasamudra, Hole Narasipura taluk, Hassan, Karnataka, India",
+   "route": {
+    "km": 243.5,
+    "min": 228.9
+   }
+  },
+  "Budikote": {
+   "lat": 12.9064764,
+   "lon": 78.1268618,
+   "display": "Budikote, Bangarapet taluk, Kolar, Karnataka, 563147, India",
+   "route": {
+    "km": 17.36,
+    "min": 22.3
+   }
+  },
+  "Santhanapalli": {
+   "lat": 12.4705324,
+   "lon": 77.8220878,
+   "display": "PUP School Santhanapalli, Denkanikottai - Bettamugalalam Road, Bettamugilalam, Denkanikottai, Krishnagiri, Tamil Nadu, 635107, India",
+   "route": {
+    "km": 72.28,
+    "min": 72.1
+   }
+  },
+  "Settipalli": {
+   "lat": 12.611551,
+   "lon": 77.8356257,
+   "display": "H Settipalli Icds, Denkanikottai - Kelamangalam - Uddanapalli Road, Kelamangalam, Denkanikottai, Krishnagiri, Tamil Nadu, 635113, India",
+   "route": {
+    "km": 55.74,
+    "min": 54.6
+   }
+  },
+  "Marudandapalli": null,
+  "Uddanapalli": {
+   "lat": 12.6085121,
+   "lon": 77.9375594,
+   "display": "Uddanapalli, Shoolagiri, Krishnagiri, Tamil Nadu, 635119, India",
+   "route": {
+    "km": 35.24,
+    "min": 47.3
+   }
+  },
+  "Kamandoddi": {
+   "lat": 12.68721,
+   "lon": 77.937682,
+   "display": "PHC, Kamandoddi, NH44, Shoolagiri, Krishnagiri, Tamil Nadu, 635105, India",
+   "route": {
+    "km": 25.55,
+    "min": 38.2
+   }
+  },
+  "Ramandoddi": null,
+  "Rayakottai": {
+   "lat": 12.5198449,
+   "lon": 78.0370221,
+   "display": "Rayakottai, Denkanikottai, Krishnagiri, Tamil Nadu, 635116, India",
+   "route": {
+    "km": 40.86,
+    "min": 52.9
+   }
+  },
+  "Masthi": {
+   "lat": 12.8741975,
+   "lon": 77.9978968,
+   "display": "Masthi PHC, SH99, Bandahatti, Masti, Maluru taluk, Kolar, Karnataka, 563139, India",
+   "route": {
+    "km": 6.9,
+    "min": 10.2
+   }
+  },
+  "Veppanapalli": {
+   "lat": 12.7065313,
+   "lon": 78.1953309,
+   "display": "Kundarapalli - Veppanapalli Road, Vepanapalli, Krishnagiri, Tamil Nadu, 635121, India",
+   "route": {
+    "km": 28.29,
+    "min": 29.7
+   }
+  },
+  "Mugulapalli": null,
+  "Bethamangala": {
+   "lat": 13.0053979,
+   "lon": 78.3303624,
+   "display": "Bethamangala, Kolar Gold Field taluk, Kolar, Karnataka, 563116, India",
+   "route": {
+    "km": 47.41,
+    "min": 51.5
+   }
+  },
+  "Thally": {
+   "lat": 12.7104652,
+   "lon": 77.7966225,
+   "display": "Hosur - Thally - Denkanikottai Road, Anthivadi, Karnoor, Hosur, Krishnagiri, Tamil Nadu, 635109, India",
+   "route": {
+    "km": 41.59,
+    "min": 41.6
+   }
+  },
+  "Hosur": {
+   "lat": 12.7183361,
+   "lon": 77.8229481,
+   "display": "Hosur, Railway Station Road, Dinnur, Hosur, Krishnagiri, Tamil Nadu, 635109, India",
+   "route": {
+    "km": 38.43,
+    "min": 38.7
+   }
+  },
+  "Kuppam": {
+   "lat": 12.7452259,
+   "lon": 78.344331,
+   "display": "Kuppam, Kuppam Mandal, Chittoor District, Andhra Pradesh, 517425, India",
+   "route": {
+    "km": 48.76,
+    "min": 52.6
+   }
+  },
+  "Bangarpet": {
+   "lat": 12.98822,
+   "lon": 78.1812561,
+   "display": "Bangarapete, Bangarapet taluk, Kolar, Karnataka, 563114, India",
+   "route": {
+    "km": 30.44,
+    "min": 36.1
+   }
+  },
+  "Malur": {
+   "lat": 13.0058697,
+   "lon": 77.9393648,
+   "display": "Maluru, Maluru taluk, Kolar, Karnataka, 562116, India",
+   "route": {
+    "km": 23.98,
+    "min": 26.2
+   }
+  },
+  "Sulagiri": {
+   "lat": 12.664763,
+   "lon": 78.0106313,
+   "display": "Shoolagiri, Krishnagiri, Tamil Nadu, 635117, India",
+   "route": {
+    "km": 23.33,
+    "min": 33.8
+   }
+  },
+  "Berikai": {
+   "lat": 12.8052213,
+   "lon": 77.9707402,
+   "display": "Berikai, Shoolagiri, Krishnagiri, Tamil Nadu, 635105, India",
+   "route": {
+    "km": 11.73,
+    "min": 15.6
+   }
+  },
+  "Nallur Hosur": {
+   "lat": 12.8092676,
+   "lon": 77.8312608,
+   "display": "Nallur - Kagganur Road, Chinna Elasagiri, Kagganur, Hosur, Krishnagiri, Tamil Nadu, 635103, India",
+   "route": {
+    "km": 31.49,
+    "min": 37.2
+   }
+  },
+  "Tekal": {
+   "lat": 12.9789489,
+   "lon": 78.0813127,
+   "display": "Tyakal, Maluru taluk, Kolar, Karnataka, 563137, India",
+   "route": {
+    "km": 22.39,
+    "min": 25.0
+   }
+  }
+ },
+ "searches": {
+  "Berigai managed farmland": [],
+  "Berigai farm plots": [],
+  "Berigai farmland for sale": [],
+  "Berigai DTCP approved plots": [],
+  "Berigai agricultural land project": [],
+  "Athimugam managed farmland": [],
+  "Athimugam farm plots": [],
+  "Athimugam farmland for sale": [],
+  "Athimugam DTCP approved plots": [],
+  "Athimugam agricultural land project": [],
+  "Shoolagiri managed farmland": [],
+  "Shoolagiri farm plots": [],
+  "Shoolagiri farmland for sale": [],
+  "Shoolagiri DTCP approved plots": [],
+  "Shoolagiri agricultural land project": [],
+  "Sulagiri managed farmland": [],
+  "Sulagiri farm plots": [],
+  "Sulagiri farmland for sale": [],
+  "Sulagiri DTCP approved plots": [],
+  "Sulagiri agricultural land project": [],
+  "Bagalur managed farmland": [],
+  "Bagalur farm plots": [],
+  "Bagalur farmland for sale": [],
+  "Bagalur DTCP approved plots": [],
+  "Bagalur agricultural land project": [],
+  "Kamasamudra managed farmland": [],
+  "Kamasamudra farm plots": [],
+  "Kamasamudra farmland for sale": [],
+  "Kamasamudra DTCP approved plots": [],
+  "Kamasamudra agricultural land project": [],
+  "Budikote managed farmland": [],
+  "Budikote farm plots": [],
+  "Budikote farmland for sale": [],
+  "Budikote DTCP approved plots": [],
+  "Budikote agricultural land project": [],
+  "Uddanapalli managed farmland": [],
+  "Uddanapalli farm plots": [],
+  "Uddanapalli farmland for sale": [],
+  "Uddanapalli DTCP approved plots": [],
+  "Uddanapalli agricultural land project": [],
+  "Santhanapalli managed farmland": [],
+  "Santhanapalli farm plots": [],
+  "Santhanapalli farmland for sale": [],
+  "Santhanapalli DTCP approved plots": [],
+  "Santhanapalli agricultural land project": [],
+  "Mugulapalli managed farmland": [],
+  "Mugulapalli farm plots": [],
+  "Mugulapalli farmland for sale": [],
+  "Mugulapalli DTCP approved plots": [],
+  "Mugulapalli agricultural land project": [],
+  "Masthi managed farmland": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Masthi farm plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Masthi farmland for sale": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Masthi DTCP approved plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Masthi agricultural land project": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Veppanapalli managed farmland": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Veppanapalli farm plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Veppanapalli farmland for sale": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Veppanapalli DTCP approved plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Veppanapalli agricultural land project": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai Road Hosur managed farmland": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai Road Hosur farm plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai Road Hosur farmland for sale": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai Road Hosur DTCP approved plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai Road Hosur agricultural land project": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Hosur Krishnagiri highway managed farmland": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Hosur Krishnagiri highway farm plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Hosur Krishnagiri highway farmland for sale": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Hosur Krishnagiri highway DTCP approved plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Hosur Krishnagiri highway agricultural land project": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Shoolagiri Rayakottai road managed farmland": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Shoolagiri Rayakottai road farm plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Shoolagiri Rayakottai road farmland for sale": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Shoolagiri Rayakottai road DTCP approved plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Shoolagiri Rayakottai road agricultural land project": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai KGF road managed farmland": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai KGF road farm plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai KGF road farmland for sale": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai KGF road DTCP approved plots": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ],
+  "Berigai KGF road agricultural land project": [
+   {
+    "error": "ddg: HTTP Error 403: Forbidden"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "url": "https://avacasa.life/buy/tamil-nadu/managed-farmland",
+   "title": "Managed Farmlands for Sale in Tamil Nadu - Prices & Listings | Avacasa",
+   "snippets": [
+    "| Avacasa › Buy › India › Tamil Nadu › Managed Farmlands | Managed Farmlands for Sale in Tamil Nadu | 19 managed farmlands for sale in Tamil Nadu · ₹15 L to ₹1.12 Cr · 20 areas | All homes · 43Apartments · 4Managed Farmlands · 19Plots · 9Villas · 11 | Denkanikottai · 8Hosur · 7ECR · 5Mahabalipuram · 5Madakkal · 2Auroville · 2Athimugam · 1Nagamangalam · 1Yedakadu · 1Berigai · 1Thally · 1Vilpatti · 1 | 19 | Managed Farmlands for sale | ₹15 L | From | ₹1.12 Cr | Up to | 4 | Property types here | Hosur, Tamil Nadu | Blooms Eco Farm | 20,000 sqft · Manage",
+    "gai · 1Thally · 1Vilpatti · 1 | 19 | Managed Farmlands for sale | ₹15 L | From | ₹1.12 Cr | Up to | 4 | Property types here | Hosur, Tamil Nadu | Blooms Eco Farm | 20,000 sqft · Managed Farmland | ₹60 L | Denkanikottai, Tamil Nadu | Vintage Bangalore | 11,000 sqft · Managed Farmland | ₹44 L | Athimugam, Tamil Nadu | Divine Groove | 5,000 sqft · Managed Farmland | ₹55 L | Hosur, Tamil Nadu | Forest Breeze | 9,583 sqft · Managed Farmland | ₹57.5 L | Hosur, Tamil Nadu | Suprabhat Farms | 10,000 sqft · Managed Farmland | ₹49.9 L | Vilpatti, Tamil Nadu | Zacs Hills Estate | Managed Farml",
+    "Nadu | Divine Groove | 5,000 sqft · Managed Farmland | ₹55 L | Hosur, Tamil Nadu | Forest Breeze | 9,583 sqft · Managed Farmland | ₹57.5 L | Hosur, Tamil Nadu | Suprabhat Farms | 10,000 sqft · Managed Farmland | ₹49.9 L | Vilpatti, Tamil Nadu | Zacs Hills Estate | Managed Farmland | ₹1 Cr | Hosur, Tamil Nadu | Vootla Farms | 10,000 sqft · Managed Farmland | ₹57.5 L | Image for representational purpose only | Denkanikottai, Tamil Nadu | A Walk in the Clouds | 10,000 sqft · Managed Farmland | ₹39.9 L | Thally, Tamil Nadu | Rose Valley collective | 6,000 sqft · Managed Farmla",
+    "ge for representational purpose only | Denkanikottai, Tamil Nadu | Lake View Farms | 10,890 sqft · Managed Farmland | Price on request | Denkanikottai, Tamil Nadu | Vasudha Kalpatharu | 10,890 sqft · Managed Farmland | Price on request | Image for representational purpose only | Shoolagiri, Tamil Nadu | Blooms Estate & Eco Valley | 20,000 sqft · Managed Farmland | ₹40 L | Image for representational purpose only | Denkanikottai, Tamil Nadu | Shivalik Hill | 10,890 sqft · Managed Farmland | ₹43.5 L | Denkanikottai, Tamil Nadu | GreenVista | 10,890 sqft · Managed Fa",
+    "tai, Tamil Nadu | Shivalik Hill | 10,890 sqft · Managed Farmland | ₹43.5 L | Denkanikottai, Tamil Nadu | GreenVista | 10,890 sqft · Managed Farmland | ₹48 L | Denkanikottai, Tamil Nadu | Tapovan Farms | 10,890 sqft · Managed Farmland | ₹60 L | Image for representational purpose only | Santhanapalli, Tamil Nadu | SilverWood Farms | 10,890 sqft · Managed Farmland | ₹27.11 L | Madakkal, Tamil Nadu | The Madakkal Ridges | 43,560 sqft · Managed Farmland | ₹1.12 Cr | Image for representational purpose only | Berigai, Tamil Nadu | H2O | 10,890 sqft · Managed Farmland | ₹59.9 L | Ab",
+    "mland | ₹59.9 L | About Tamil Nadu | The state divides into three distinct second-home zones. The East Coast Road (ECR) belt, running south from Chennai through Mahabalipuram, Pondicherry, Auroville, and Tranquebar, anchors the coastal weekend market. The interior (Hosur, Denkanikottai) acts as Bengaluru's southern weekend belt. | Tamil Nadu's geography divides into the Coromandel Coast along the Bay of Bengal, the Western Ghats forming the western border (with the Nilgiris and Anaimalai sub-ranges), and the Deccan plateau inte"
+   ],
+   "prices": [
+    "rs,",
+    "rs.",
+    "₹1 Cr",
+    "₹1.12 Cr",
+    "₹15 L",
+    "₹27.11 L",
+    "₹39.9 L",
+    "₹40 L",
+    "₹43.5 L",
+    "₹44 L",
+    "₹48 L",
+    "₹49.9 L",
+    "₹55 L",
+    "₹57.5 L",
+    "₹59.9 L",
+    "₹60 L",
+    "₹72 L"
+   ],
+   "coords": [],
+   "n_chars": 4808
+  },
+  {
+   "url": "https://avacasa.life/buy/karnataka/managed-farmland",
+   "title": "Managed Farmlands for Sale in Karnataka - Prices & Listings | Avacasa",
+   "snippets": [],
+   "prices": [
+    "rs 5,800",
+    "rs,",
+    "rs.",
+    "₹1.5 Cr",
+    "₹15 L",
+    "₹17.88 L",
+    "₹22 L",
+    "₹27 L",
+    "₹28.69 L",
+    "₹3.75 Cr",
+    "₹34.74 L",
+    "₹38.94 L",
+    "₹40 L",
+    "₹44 L",
+    "₹45 L",
+    "₹46.44 L",
+    "₹51.94 L",
+    "₹52 L",
+    "₹54.45 L",
+    "₹55.1 L",
+    "₹57 L",
+    "₹59.13 L",
+    "₹60 L",
+    "₹64 L",
+    "₹64.94 L"
+   ],
+   "coords": [],
+   "n_chars": 5117
+  },
+  {
+   "url": "https://sanctityferme.com/farmlands-for-sale-near-bangalore",
+   "title": "Farm Land for Sale in Bangalore | Buy Farm Plots Near Bangalore",
+   "snippets": [
+    "Farm Plots for Sale — Available Options | Farm Plots for Sale — Available Options | Choose from verified, demarcated plots across our communities near Bangalore.  | Each location has internal roads, water infrastructure, and managed services. | Blue Horizon | Available | Shoolagiri–Krishnagiri belt, ~2 km from NH44. Eco-conscious managed farmland with planned lifestyle amenities.  | ₹700 / sq. ft. | View Details | Aspira | New Launch | Tholampalayam, near Coimbatore (~30 min via NH181). 150+ acre premium community in a lush valley. | Enquire for",
+    "nscious managed farmland with planned lifestyle amenities.  | ₹700 / sq. ft. | View Details | Aspira | New Launch | Tholampalayam, near Coimbatore (~30 min via NH181). 150+ acre premium community in a lush valley. | Enquire for pricing | View Details | Sunset Slopes | Sold Out | Shoolagiri (near Hosur), ~90 min from Electronic City. Fully developed community with weekend homes. | ₹750 / sq. ft. | View Details | Sacred Stacks | Available | Shoolagiri (near Hosur), ~45 min from Sarjapura. Panoramic views, sustainable farming, low footprint. | ₹580 / sq. f",
+    "nic City. Fully developed community with weekend homes. | ₹750 / sq. ft. | View Details | Sacred Stacks | Available | Shoolagiri (near Hosur), ~45 min from Sarjapura. Panoramic views, sustainable farming, low footprint. | ₹580 / sq. ft. | View Details | Divine Grove | Sold Out | Athimugam, Berigai Road (TN), ~45 min from Sarjapura. Elevated terrain with orchard-like layout. | ₹650 / sq. ft. | View Details | Blue Horizon | Available | Shoolagiri–Krishnagiri belt, ~2 km from NH44. Eco-conscious managed farmland with planned lifestyle amenities.  | ₹700 /",
+    "ra. Elevated terrain with orchard-like layout. | ₹650 / sq. ft. | View Details | Blue Horizon | Available | Shoolagiri–Krishnagiri belt, ~2 km from NH44. Eco-conscious managed farmland with planned lifestyle amenities.  | ₹700 / sq. ft. | View Details | Divine Grove | Sold Out | Athimugam, Berigai Road (TN), ~45 min from Sarjapura. Elevated terrain with orchard-like layout. | ₹650 / sq. ft. | View Details | Sunset Slopes | Sold Out | Shoolagiri (near Hosur), ~90 min from Electronic City. Fully developed community with weekend homes. | ₹750 / sq. ft. | Vie",
+    "tronic City. Fully developed community with weekend homes. | ₹750 / sq. ft. | View Details | Aspira | New Launch | Tholampalayam, near Coimbatore (~30 min via NH181). 150+ acre premium community in a lush valley. | Enquire for pricing | View Details | Sacred Stacks | Available | Shoolagiri (near Hosur), ~45 min from Sarjapura. Panoramic views, sustainable farming, low footprint. | ₹580 / sq. ft. | View Details | Blue Horizon | Available | Shoolagiri–Krishnagiri belt, ~2 km from NH44. Eco-conscious managed farmland with planned lifestyle amenities.  | ₹7",
+    "ic views, sustainable farming, low footprint. | ₹580 / sq. ft. | View Details | Blue Horizon | Available | Shoolagiri–Krishnagiri belt, ~2 km from NH44. Eco-conscious managed farmland with planned lifestyle amenities.  | ₹700 / sq. ft. | View Details | Sunset Slopes | Sold Out | Shoolagiri (near Hosur), ~90 min from Electronic City. Fully developed community with weekend homes. | ₹750 / sq. ft. | View Details | Sacred Stacks | Available | Shoolagiri (near Hosur), ~45 min from Sarjapura. Panoramic views, sustainable farming, low footprint. | ₹580 / sq. f",
+    "nic City. Fully developed community with weekend homes. | ₹750 / sq. ft. | View Details | Sacred Stacks | Available | Shoolagiri (near Hosur), ~45 min from Sarjapura. Panoramic views, sustainable farming, low footprint. | ₹580 / sq. ft. | View Details | Divine Grove | Sold Out | Athimugam, Berigai Road (TN), ~45 min from Sarjapura. Elevated terrain with orchard-like layout. | ₹650 / sq. ft. | View Details | Aspira | New Launch | Tholampalayam, near Coimbatore (~30 min via NH181). 150+ acre premium community in a lush valley. | Enquire for pricing | View D",
+    "th corridors with good connectivity and natural surroundings. The right location shapes your experience and your resale comfort later. We prioritise areas with strong road links, nearby towns for essentials, and a pleasant micro-climate. | Popular belts include Shoolagiri (near Hosur) for a close proximity to nature, Shoolagiri – Krishnagiri belt for eco-conscious planning, and Athimugam, Berigai road, for elevated topography and orchard-like layout. When comparing farm land near Bangalore, check: | Does the water availabilit",
+    "le compared to city real estate, with prices increasing in well-connected areas. | Where can I find farm land for sale in Bangalore? | Farm land for sale in Bangalore is mostly available in the outskirts, typically 30 to 90 km from the city. Popular areas include Hosur, Shoolagiri, and surrounding growth corridors where farm plots are more accessible and suitable for long-term investment. | Are farm plots near Bangalore suitable for weekend stays? | Yes. Many owners use their plots for day trips and short breaks. For overnight"
+   ],
+   "prices": [
+    "5 Lakh",
+    "rs.",
+    "₹580 / sq. ft",
+    "₹650 / sq. ft",
+    "₹700 / sq. ft",
+    "₹750 / sq. ft"
+   ],
+   "coords": [],
+   "n_chars": 12441
+  },
+  {
+   "url": "https://sanctityferme.com/",
+   "title": "Buy Best Managed Farmland for Sale near Bangalore | Sanctity Ferme",
+   "snippets": [
+    "uild their dream farmhouses. | 0 | 0 | Projects | 4 projects sold out. A few plots in Blue Horizon & Aspira available now! | 0 | 0 | Projects | 4 projects sold out. A few plots in Blue Horizon & Aspira available now! | 0+ | 0+ | Acres | Acres of Managed Farmland | In the lush hills of Shoolagiri — just 90 mins from Bangalore. | 0+ | 0+ | Acres | Acres of Managed Farmland | In the lush hills of Shoolagiri — just 90 mins from Bangalore. | 0 | 0 | Lakh+ | Trees Planted | Building India’s first regenerative farm community, one tree at a time | 0 | 0 | Lakh+ | Trees Planted | Build",
+    "munity building alongside you. | Community-First Model | Founders live within the community building alongside you. | Community-First Model | Founders live within the community building alongside you. | Quick Access, Remote Peace | Just 90 mins from Bangalore. 10 mins to Shoolagiri Market. | Quick Access, Remote Peace | Just 90 mins from Bangalore. 10 mins to Shoolagiri Market. | Quick Access, Remote Peace | Just 90 mins from Bangalore. 10 mins to Shoolagiri Market. | Testimonials | Hear from Our Community | Real stories from people who’ve made Sa",
+    "t are managed farmlands? | Managed farmlands are owned plots that come with ongoing upkeep, shared infrastructure, and professional operations so the land stays secure and usable. | Where are your managed farmlands located near Bangalore? | Our communities are near Shoolagiri, Tamil Nadu, about 90 minutes from Bangalore via NH44. | Is managed farmland a safe investment near Bangalore? | It can be, when projects have clear titles, verified approvals, and reliable operations. We assist with due diligence, registration, and compliance"
+   ],
+   "prices": [
+    "0 Lakh",
+    "5 lakh",
+    "65 lakhs",
+    "rs.",
+    "₹450",
+    "₹450 per sq. ft",
+    "₹50",
+    "₹55"
+   ],
+   "coords": [],
+   "n_chars": 17732
+  },
+  {
+   "url": "https://bloomsecovillage.com/",
+   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "url": "https://themistyvalley.in/h2o-farms/",
+   "title": "H2O Farms | Farm Land for Sale in Berigai, Sarjapur",
+   "snippets": [
+    "| H2O Farms | Farm Land for Sale in Berigai, Sarjapur |  Skip to content | Home | Our Roots | Projects | Blog | Contact | Plan a Site Visit |  Plan a Site Visit  | Home | Our Roots | Projects | Blog | Contact | H2O Farms — Water-Centred Managed Farmland in Berigai, Near Sarjapur. | 69 acres of managed farmland built around a sing",
+    "erigai, Near Sarjapur. | 69 acres of managed farmland built around a single conviction — that land with dependable water beneath it is land worth owning for the long term.  |  Schedule A Site Visit | H20 Farmland  | Location Overview  | Total Area  | 69 Acres  | Location   | Berigai, Near Sarjapur  | Status  | Ongoing  | Available Plot Sizes  | 0.25 Acre · 0.5 Acre · 1 Acre  | Nearby landmark  | STRR Corridor · 25 km from Sarjapur Town | Project Overview  | Most farmland holds soil. | H2O Farms holds Both water and Soil. | The name is deliberate. Everythi",
+    "izes  | 0.25 Acre · 0.5 Acre · 1 Acre  | Nearby landmark  | STRR Corridor · 25 km from Sarjapur Town | Project Overview  | Most farmland holds soil. | H2O Farms holds Both water and Soil. | The name is deliberate. Everything about how this 69-acre managed farm community in Berigai has been planned — the underground recharge pits, the bio pool, the careful attention to subsurface water retention — comes from a straightforward understanding of what makes agricultural land productive and durable across decades: water availability beneat",
+    "its, the bio pool, the careful attention to subsurface water retention — comes from a straightforward understanding of what makes agricultural land productive and durable across decades: water availability beneath the surface, managed properly from the start. | Berigai sits roughly 25 kilometres from Sarjapur town and falls within the broader corridor that the STRR — the 280 km Satellite Town Ring Road encircling Bangalore — is actively reshaping. The Sarjapur belt is one of the most documented growth corridors coming out",
+    "Sarjapur town and falls within the broader corridor that the STRR — the 280 km Satellite Town Ring Road encircling Bangalore — is actively reshaping. The Sarjapur belt is one of the most documented growth corridors coming out of Bangalore’s southeastern edge. Berigai, where H2O Farms sits, is approximately 25 km from Sarjapur town. The land here is at a higher elevation — around 800 meters above sea level — which contributes to cooler air, lower humidity through summer months, and a water table that the project’s underg",
+    "es H20 Farmland Includes  |  Picket-Fenced, Demarcated Plots  |  Gaushala  |  Swimming Pool and Bio Pool  |  Community Restaurant  |  Kids Play Area  |  Gazebos  |  3 Phase Electricity Connection  | And Many More !  |  Plan A Site Visit | Why H2O Farmland  |  25 km from Sarjapur — Berigai, Sarjapur Belt  |  Located in Berigai, within one of the most consistently watched agricultural corridors in South India. Practical distance from Bangalore's southeastern edge, within the documented outward reach of the Sarjapur corridor — accessible without",
+    "tly watched agricultural corridors in South India. Practical distance from Bangalore's southeastern edge, within the documented outward reach of the Sarjapur corridor — accessible without being inside the development pressure.  |  Built Around Water — 69 Acres, Berigai  |  H2O Farms is named for the reason it works. Underground recharge pits across the full 69 acres maintain subsurface moisture year-round — reducing irrigation dependency, supporting deeper root systems, and keeping the soil productive through dry months whe",
+    "ally vetted documentation. Before any plot is listed, all legal aspects are verified — title, encumbrance, and RTC. Ownership is transparent. Documentation is structured. Due diligence is done before you sign anything.  | Well Connected to Key Locations  |  H2O  |  Berigai, Sarjapura  | Conveniently Connected  | Sarjapura  | 26 KM · 30-40 Minutes Drive  | Whitefield  | 37 KM · 45-50 Minutes Drive  | Silk Board  | 48 KM · 60-90 Minutes Drive  | Electronic City  | 55 KM · 60-90 Minutes Drive  | 3 Unique Buyer Points  | People Choose H2O Farms | Which",
+    "ce you are standing on it.  |  Schedule A Site Visit | Quick Links | Home | Our Roots | Projects | Blog | Contact | Our offerings | Managed Farmland | Farm Plot Investment | Weekend Farm Retreats | Land Maintenance | Project Site Location | Agalakottai (37) Village, Denkanikottai Taluk, Krishnagiri District. | Call Us: +91 7996667477 | Copyright © 2026 Misty Valley | Misty Valley is a premium managed farmland project developed and maintained by Anugraha Farms. |  Scroll to Top | Get Project Details |"
+   ],
+   "prices": [],
+   "coords": [],
+   "n_chars": 6935
+  },
+  {
+   "url": "https://www.farminguru.in/",
+   "title": "Home - Farmguru",
+   "snippets": [
+    "|  Home - Farmguru |  Skip to content | Farmguru |  farm@farminguru.in  |  Price Starting from Rs 24 Lakhs...Hurry! Limited Slots left  |  Only 16 Plots out of 121 Plots remaining..  |  500% Land value appreciation in a span of 9 years..  |  Located in Athimugam, Berigai road, Tamil Nadu..  |  45 minutes drive from Sarjapura, Bangalore.  |  Free Maintenance for 1st year  |  Schedule a Visit  |  farm@farminguru.in  |  Schedule a Visit  |  Price Starting from Rs 24 Lakhs...Hurry! Limited Slots left  |  Only 16 Plots out of 121 Plo",
+    "e Maintenance for 1st year  |  Schedule a Visit  |  farm@farminguru.in  |  Schedule a Visit  |  Price Starting from Rs 24 Lakhs...Hurry! Limited Slots left  |  Only 16 Plots out of 121 Plots remaining..  |  500% Land value appreciation in a span of 9 years..  |  Located in Athimugam, Berigai road, Tamil Nadu..  |  45 minutes drive from Sarjapura, Bangalore.  |  Free Maintenance for 1st year  |  Menu | Home | Farm Plots | Farm House | Farming Practices | Divisions | Media | Contact | Farm Guru Achievements  | Over 400 acreage of barren land converted to lush g",
+    "xotic vegetation and fruits  | Farm buddy App facilitates Tech Based monitoring system to track Farm maintenance work  | Over 1500 attendees for the Farm Workshops conducted since inception  | Welcome to  | Farm Guru  |  Managed Farm plots by Farm guru, located towards Athimugam, Berigai road, Tamil Nadu is hardly 45 minute drive from Sarjapura, Bangalore. Farm guru is a consortium of farm developers, agriculturists and green architects with a deep commitment to sustainable living, food forest and modern agriculture practices. | Farm",
+    "| Life @ Farm Guru  | Phase I   | Budget   | Starts from  35 Lakhs for  Quarter acre Farm Plots  | Availability  | Only 4 Farm Plots remaining!  | Phase II  | Budget   | Starts from  28  Lakhs for  Quarter acre Farm Plots  | Availability  | Only 13 Farm Plots remaining  | Location Athimugam, Berigai Road, Tamil Nadu  | Farm House  | We offer comprehensive support from architectural design to building your dream sustainable farm house, ensuring that it perfectly aligns with the nature. Our services extend to creating lush gardens, sustainable farmi",
+    "of perma culture to completely transform barren lands into beautiful, green, and picturesque locations. Over a span of just nine years, Farm Guru has transformed over 400+ acres of barren land to Green food forest.  | Organic Farm Yield  | Get in Touch  |  Address | Athimugam, Berigai Road,  | Tamil Nadu  | 50 Km Electronic City, Bangalore  | 40 Km Hosur Airport  | 28 Km Sarjapura, Bangalore  |  Contact |  Mail Us : farm@farminguru.in |  Call Us : +91-8129 202040  | Have a question?  |  Have a question | Δ | Name | Email | Whatsapp Number | Message | Submit |",
+    "eep commitment to sustainable living, food forest and modern agriculture practices.  | Connect With Us  |  Icon-social-facebook | Quick Links  |  Home |  Farm Plots |  Farm House |  Farming Practices |  Divisions |  Farm Guru Achievements |  Media |  Contact | Contact Us  |  Farmguru |  Athimugam, Berigai Road, |  Tamil Nadu |  +91- 8129 202040 |  farm@farminguru.in |  2016 - 2026 © Farmguru. All Rights Reserved |  Scroll Up  |"
+   ],
+   "prices": [
+    "35 Lakhs",
+    "Rs 24 Lakhs",
+    "rs,"
+   ],
+   "coords": [],
+   "n_chars": 5813
+  },
+  {
+   "url": "https://ecolandfarms.in/",
+   "title": "Farm stay near Bangalore - Ecoland Farms 🏕️",
+   "snippets": [
+    "here for a day or a week, we guarantee comfort and relaxation in a serene environment, perfect for Remote workstation needs with tranquil surroundings and opportunities for Stargazing under clear and dark sky. Explore nearby attractions like the breathtaking Shoolagiri Hills, the historic Mallachandram Dolmen, the tranquil Athetti Lake, and the renowned Clover Greens Golf Course just 30 minutes away, each offering unique experiences to enhance your stay. As a sustainable farm stay, we promote eco-friendly practices like",
+    "dly farm stays near Bangalore – Ecoland Farms | March 29, 2025 | Fresh Farm To Table Delight Near Bangalore at Ecoland Farms | March 29, 2025 | More Blogs | Turn these stories into your experience | Check Pricing | Facebook-f | Youtube | Instagram | Location | Mensandoddi Village, | Athimugam Post, | Shoolagiri (Taluk), | Krishnagiri Tamil Nadu | Book Your stay now | +91 80730 04613 | Quick Links | Reviews | FAQ | Terms & Conditions | Privacy policy | © 2025 Ecoland Farms. All rights reserved. | Social Chat is free, download and try it now here!  |"
+   ],
+   "prices": [
+    "rs 0",
+    "rs,",
+    "rs."
+   ],
+   "coords": [],
+   "n_chars": 6965
+  },
+  {
+   "url": "https://pvs-promoters.com/projects",
+   "title": "Coco Farmland Projects Hosur & Bangalore | PVS Promoters | PVS Promoters",
+   "snippets": [
+    "Coco Farmland Projects Hosur & Bangalore | PVS Promoters | PVS Promoters | +91 96007 95354pvscivilconstruction@gmail.comAppavu Nagar, Thally Road, Hosur - 635109 | PVS Promoters | Your Lifelong Realtor! | HomeAbout UsProjectsServicesContactEnquire Now | HomeAbout UsProjectsServicesContactEnquire N",
+    "sContactEnquire Now | HomeAbout UsProjectsServicesContactEnquire Now | +91 96007 95354pvscivilconstruction@gmail.com | Our Projects | Explore Portfolio | Filter by status or category. | AllOngoingResidentialCommercialFarmland | Ongoing | PVS Coco Farmland Phase-1 | Pathakotta, Hosur | From ₹8.5 Lakhs | On-Going | PVS Coco Farmland Phase-2 | Pathakotta-2, Hosur | From ₹9 Lakhs | Available | Coco Farmland Shoolagiri | Shoolagiri, Tamil Nadu | Enquire Now | Ongoing | The Emerald Estate | Hosur, Tamil Nadu | ₹1.2 Cr+ | Available | Shanvi Garden City | Kamandotti to Uddanap",
+    "-2, Hosur | From ₹9 Lakhs | Available | Coco Farmland Shoolagiri | Shoolagiri, Tamil Nadu | Enquire Now | Ongoing | The Emerald Estate | Hosur, Tamil Nadu | ₹1.2 Cr+ | Available | Shanvi Garden City | Kamandotti to Uddanapalli Road | ₹1,799/sqft | Ongoing | Shanvi Garden City II | Bangalore-Krishnagiri Highway | In Progress | Available | Village Farm House | Thally Road, Hosur | Premium | Available | Village Farm Phase I | Hosur, Tamil Nadu | Luxury | PVS Promoters | Your Lifelong Realtor! | Premium coco farmland and residential projects in Hosur since 2009. 240+ projects and 11,0",
+    "jects and 11,000+ satisfied families. | FacebookYouTube | Quick Links | Home | About Us | Projects | Services | Contact | Privacy Policy | Contact | +91 96007 95354 | pvscivilconstruction@gmail.com | #79/B, 1st Floor | Manjunatha Complex | Opp-Seventhday School | Appavu Nagar, Thally Road | Hosur - 635109 | Newsletter | Get updates on new projects and offers.Subscribe | © 2009–2026 PVS Promoters. All rights reserved. Powered by Unity Software Solution. |"
+   ],
+   "prices": [
+    "rs.",
+    "₹1,799/sqft",
+    "₹1.2 Cr",
+    "₹8.5 Lakhs",
+    "₹9 Lakhs"
+   ],
+   "coords": [
+    [
+     12.733267,
+     77.811358
+    ]
+   ],
+   "n_chars": 1487
+  },
+  {
+   "url": "https://bagalur.jainfarms.com/",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.nbrgroup.in/farm-plots-near-bangalore",
+   "title": "Farm Plots near Bangalore | Farm Plots in Bangalore | NBR Group",
+   "snippets": [
+    "ing for such homes. | Call us today to have a look at our wide range of properties from farm houses to villas, from houses to apartments! Invest in our farm plots near Bangalore for unbelievable prices. | NBR TRIFECTA  |  SARJAPUR!  | Located in the charming Sarjapur-Hosur Road belt, NBR Trifecta DTCP approved (No. 11/2017) villa plots gated community  | 60  | ACRES  | 679  | PLOTS  | DTCP  | (NO. 11/2017)  |  APPROVED  |  Learn More  | NBR HILLS VIEW  |  NANDHI HILLS, NEAR DEVANAHALLI!  |  RERA#: PRM/KA/RERA/1254/460/PR/190131/002314!  | Located Nand",
+    "AHALLI!  |  RERA#: PRM/KA/RERA/1254/460/PR/190131/002314!  | Located Nandihills near Devanahalli, NBR Hills View CUDA approved number 17/2016-17 villa plots gated community  | 25  | ACRES  | 352  | PLOTS  | CUDA  | (NO. 17/2016-17)  |  APPROVED  |  Learn More  | NBR GREEN VALLEY  |  HOSUR-BAGALUR ROAD!  | It is located in Hosur Bagalur road, NBR green valley HNTDA Approved number 88/2018 villa plots gated community  | 80  | ACRES  | 1224  | PLOTS  | DTCP  | (NO. 88/2018)  |  APPROVED  |  Learn More  | Other Projects  | NBR MEADOWS  |  HOSUR (ALASANATHAM ROAD)  | It is",
+    "AD!  | It is located in Hosur Bagalur road, NBR green valley HNTDA Approved number 88/2018 villa plots gated community  | 80  | ACRES  | 1224  | PLOTS  | DTCP  | (NO. 88/2018)  |  APPROVED  |  Learn More  | Other Projects  | NBR MEADOWS  |  HOSUR (ALASANATHAM ROAD)  | It is located in HOSUR Alasanatham road. NBR meadows HNTDA Approved number 90/2018 villa plots gated community  | NBR Orange County  |  Bagalur (Berigai road)  | It is located in Bagalur Berigai road. NBR orange county HNTDA Approved number 86/2018 villa plots gated community  | NBR Golden",
+    "am road. NBR meadows HNTDA Approved number 90/2018 villa plots gated community  | NBR Orange County  |  Bagalur (Berigai road)  | It is located in Bagalur Berigai road. NBR orange county HNTDA Approved number 86/2018 villa plots gated community  | NBR Golden Valley  |  Bagalur Town, Hosur.  | It is located in Bagalur town, Hosur road. NBR Golden valley HNTDA Approved number 102/2018 villa plots gated community  | Enquire Now  | Farm plots near Bangalore  | SHARE THIS  | Want to learn more? Interested in plots? Reach out!  |  Contact Us  |  Site",
+    "tments(Sarjapur Road)  |  NBR Golden Valley  |  NBR Green Valley  |  NBR Hills View  |  NBR Meadows  |  NBR Trifecta  |  + ?  | NBR QUICK MENU  | NBR  | About Us  | Blogs  | Press Releases  | Contact Us  | FAQ  | NBR Soul of the Seasons  | NBR PLOTS LINKS  | Plots In Sarjapur Road  | Plots In Hosur  | Plots In Bagalur  | Plots In East Bangalore  | NBR APARTMENTS LOCATIONS  | NBR Apartments  | Flats In Whitefield  | Apartments In Whitefield  | Flats In East Bangalore  | Flats In Kodathi  | Apartments In Gunjur  | Apartments in Sarjapur Road  | Apartments In Kaikondrahalli  | Ap"
+   ],
+   "prices": [],
+   "coords": [],
+   "n_chars": 4880
+  },
+  {
+   "url": "https://www.farmlandbazaar.com/",
+   "title": "Farmland Bazaar – Buy & Sell Farmland Across India | Farmland Bazaar",
+   "snippets": [
+    "ty | Swimming Pool | Garden | Club House | Budget | Under ₹50 Lakhs | ₹50 – 70 Lakhs | ₹70 – 90 Lakhs | ₹1 – 2 Crores | Sign InPost Your Property | Explore Farmland by City | Farmland Near BengaluruFarmland Near PuneFarmland Near HyderabadFarmland Near Bengaluru RuralFarmland Near KrishnagiriFarmland Near ChikkaballapurFarmland Near JaipurFarmland Near NoidaFarmland Near RangareddiFarmland Near BhongirFarmland Near CoimbatoreFarmland Near GurgaonFarmland Near HindupurFarmland Near LucknowFarmland Near MumbaiFarmland Near MysuruFarmland Near Nagpur",
+    "a - 85 acre | Trending | FARMLAND | Neralu Sandal Valley | Bengaluru, Karnataka | Neralu Farms | ₹40.00 LakhsOnwards | Project Area - 22 acre | FARMLAND | Prashantha Vana | Chikkaballapur, Karnataka | Jd Homes | ₹45.68 LakhsOnwards | Project Area - 10 acre | Sponsored | FARMLAND | H2O Farms | Krishnagiri, Tamil Nadu | Aranyakaa Farms | ₹68.00 LakhsOnwards | Project Area - 61 acre | FARMLAND | Tapovan | Thally, Tamil Nadu | Aranyakaa Farms | ₹59.78 LakhsOnwards | Project Area - 100 acre | Explore All Properties | Why Choose Us? | Experienced Team | User-Friendly Portal | Pay Zero Commiss",
+    "xplore All Properties | Why Choose Us? | Experienced Team | User-Friendly Portal | Pay Zero Commission | Trending Properties in Top Cities | Explore our latest projects and property listed by Top rated agencies | BengaluruBengaluru RuralBhongirChikkaballapurHyderabad | JaipurKrishnagiriNoidaPuneRangareddi | Featured | FARMLAND | The Sanctuary Farm | Bengaluru, Karnataka | Dhara Ventures | ₹39.00 LakhsOnwards | Project Area - 5.25 acre | Featured | FARMLAND | Mount Quintaa | Bengaluru, Karnataka | Mount Quintaa | ₹52.25 LakhsOnwards | Project Area - 28 acre | Sponsored | FA",
+    "le | K | KSHETHRA GROUP | Featured Developer | 4.7 | 0Projects | 684Acres Sold | 145Reviews | View Developer Profile | U | USM Infra | Featured Developer | 4.8 | 0Projects | 606Acres Sold | 174Reviews | View Developer Profile | Neralu Farms | Featured Developer | 4.6 | No 302, Manpho Greens Layout, Bagaluru, Bengaluru Karnataka 562149, Bengaluru | 4Projects | 100Acres Sold | View Developer Profile | View All Developers | The Farm Journal | Latest articles, expert guides, and market trends | Industry Updates & Reads | Mother Earth: 9 Projects, 1,000+ Acres, One Vision for Susta"
+   ],
+   "prices": [
+    "70 Lakhs",
+    "90 Lakhs",
+    "rs 10,000",
+    "rs 500",
+    "rs 6",
+    "rs,",
+    "rs.",
+    "₹1",
+    "₹11.94",
+    "₹17.82",
+    "₹17.91",
+    "₹18.00",
+    "₹37",
+    "₹37.16",
+    "₹39",
+    "₹39.00",
+    "₹40.00",
+    "₹45.68",
+    "₹50",
+    "₹50 Lakhs",
+    "₹52.25",
+    "₹59.78",
+    "₹68.00",
+    "₹70",
+    "₹72.00"
+   ],
+   "coords": [],
+   "n_chars": 8606
+  },
+  {
+   "url": "https://www.realestateindia.com/hosur-property/farm-land-for-sale.htm",
+   "title": "Agricultural Land for sale in Hosur | Buy 251+ Farm Land in Hosur",
+   "snippets": [
+    "| Agricultural Land for sale in Hosur | Buy 251+ Farm Land in Hosur  |  Hosur  | Search from Over 2500 Cities - | All India | POPULAR CITIES | Delhi | Mumbai | Gurgaon | Noida | Bangalore | Ahmedabad | Navi Mumbai | Kolkata | Chennai | Pune | Greater Noida | Thane | Other CITIES | Agra | Bhiwadi | Bhubaneswar | Bhopal | Chandigarh | Coimbato",
+    "nnai | Pune | Greater Noida | Thane | Other CITIES | Agra | Bhiwadi | Bhubaneswar | Bhopal | Chandigarh | Coimbatore | Dehradun | Faridabad | Ghaziabad | Haridwar | Hyderabad | Indore | Jaipur | Kochi | Lucknow | Ludhiana | Nashik | Nagpur | Surat | Vadodara |  Buy  | Property By Locality  | Property for Sale in Hosur | Property for Sale in Bagalur Road | Property for Sale in Shoolagiri | Property for Sale in Alasanatham Road | Property for Sale in Kothagondapalli | Property for Sale in Rayakottai Road | Property for Sale in Mathigiri | Property for Sale in Kelamangalam Road | Property fo",
+    "t Phase II | Property for Sale in Nallur | Property for Sale in Karapalli | Property for Sale in Gokul Nagar | Property for Sale in Sarjapur | Property for Sale in Avalapalli | Property for Sale in Anekal | View all Locality  | Property By Type  | Residential Plots for Sale in Hosur | House for Sale in Hosur | Agricultural Land for Sale in Hosur | Villa for Sale in Hosur | Flats for Sale in Hosur | Commercial Land for Sale in Hosur | Farm House for Sale in Hosur | Industrial Land for Sale in Hosur | Builder Floors for Sale in Hosur | Penthouse for Sale in",
+    "House for Sale in Hosur | Agricultural Land for Sale in Hosur | Villa for Sale in Hosur | Flats for Sale in Hosur | Commercial Land for Sale in Hosur | Farm House for Sale in Hosur | Industrial Land for Sale in Hosur | Builder Floors for Sale in Hosur | Penthouse for Sale in Hosur | Warehouse for Sale in Hosur | Commercial Shops for Sale in Hosur | Office Space for Sale in Hosur | Factory for Sale in Hosur | Guest House for Sale in Hosur  | Property By BHK  |  1 BHK Property for Sale in Hosur  |  2 BHK Property for Sale in Hosur  |  3 BHK Property for S",
+    "use for Sale in Hosur | Commercial Shops for Sale in Hosur | Office Space for Sale in Hosur | Factory for Sale in Hosur | Guest House for Sale in Hosur  | Property By BHK  |  1 BHK Property for Sale in Hosur  |  2 BHK Property for Sale in Hosur  |  3 BHK Property for Sale in Hosur  |  4 BHK Property for Sale in Hosur  |  5 BHK Property for Sale in Hosur  |  1 RK Property for Sale in Hosur  | Property By Budget  |  Property for Sale within 40 lakhs  |  Property for Sale within 50 lakhs  |  Property for Sale within 30 lakhs  |  Property for Sale within",
+    "perty for Sale within 20 lakhs  |  Property for Sale within 1 crore  |  Property for Sale within 3 crores  |  Property for Sale within 5 lakhs  |  Property for Sale within 10 lakhs  |  Property for Sale within 4 crores  |  Rent  | Property By Locality  | Property for Rent in Hosur | Property for Rent in Shoolagiri | Property for Rent in Sarjapur | Property for Rent in Bangalore Road | Property for Rent in Kelamangalam Road | Property for Rent in Mookondapalli | Property for Rent in Bagalur Road | Property for Rent in Karapalli | Property for Rent in A",
+    "tipalli | Property for Rent in Nehru Nagar Extension | Property for Rent in Perandapalli | Property for Rent in Avalapalli | Property for Rent in Gokul Nagar | Property for Rent in Chennathur | Property for Rent in Nallur  | Property By Type  | Warehouse / Godown for Rent in Hosur | Independent House for Rent in Hosur | Industrial Land for Rent in Hosur | Office Space for Rent in Hosur | Commercial Plots for Rent in Hosur | Flats / Apartments for Rent in Hosur | Showrooms for Rent in Hosur | Commercial Shops for Rent in Hosur | Residential Land / Plot",
+    "ouse for Rent in Hosur | Industrial Land for Rent in Hosur | Office Space for Rent in Hosur | Commercial Plots for Rent in Hosur | Flats / Apartments for Rent in Hosur | Showrooms for Rent in Hosur | Commercial Shops for Rent in Hosur | Residential Land / Plots for Rent in Hosur | Farm / Agricultural Land for Rent in Hosur | Factory for Rent in Hosur  | Property By BHK  |  2 BHK Property for Rent in Hosur  |  3 BHK Property for Rent in Hosur  |  Projects  | Projects in Hosur  | Projects in Hosur | Projects in Bagalur Road | Projects in Shoolagiri | Projec",
+    "jects in Denkanikottai Road | Projects in Perandapalli | Projects in Kempatti | Projects in Denkanikottai | Projects in Chennathur | Projects in Nallur | Projects in Thalli | Projects in Sipcot Phase I | Projects in Ring Road | Projects in Kelamangalam Road  |  Agents  | Agents in Hosur  | Real Estate Agents in Hosur | Real Estate Agents in Bagalur Road | Real Estate Agents in Shoolagiri | Real Estate Agents in Bangalore Road | Real Estate Agents in Denkanikottai | Real Estate Agents in Alasanatham Road | Real Estate Agents in Alasanatham | Real Estate Agen",
+    "Agents in Alasanatham | Real Estate Agents in Kelamangalam Road | Real Estate Agents in Thalli | Real Estate Agents in Kothagondapalli | Real Estate Agents in Ring Road | Real Estate Agents in Bathalapalli | Real Estate Agents in Denkanikottai Road | Real Estate Agents in Rayakottai Road | Real Estate Agents in Avalapalli | Real Estate Agents in Gokul Nagar | Real Estate Agents in Nallur | Real Estate Agents in Anekal | Real Estate Agents in NH 207 | Real Estate Agents in Mathigiri | Real Estate Agents in Karapalli  |  Services  | For Owner  | Post Proper",
+    "li  |  Services  | For Owner  | Post Property for Sale/Rent  | Property Promotion / Ads  | Dashboard / My Listings  | Submit Your Property Requirement  | For Agents  |  Property Leads New  |  Post Multiple Listings  |  Dashboard / My Listings  |  Subscription Packages  | Services in Hosur  | Architects in Hosur | Building Contractors in Hosur | Interior Decorators in Hosur | Property Consultants in Hosur | Real Estate Agents in Hosur | Builders in Hosur | Vaastu Consultant in Hosur  | Post Property Free  |  Help Center  |  Sales Enquiry  |  9:30AM to 6:00PM IST  |  +",
+    "New to RealEstateIndia? Sign Up  |  Profile  |  My Dashboard  |  My Enquiry  |  Post Property  |  My Property  |  Property Leads New  |  Post Requirement  |  Advertise with us  |  Search by Property ID  |  Download App  | Buy  | Buy  | Rent  | PG  | Search By  |  Near Me Properties  |  Home  |  Hosur Real Estate  |  Property for Sale in Hosur  |  Agricultural Land for sale in Hosur  | Agricultural Land for Sale in Hosur  | Filter  |  Reset  | Applied Filters  | Farm / Agricultural Landx  | Budget  |  Min  |  5 Lacs  |  10 Lacs  |  15 Lacs  |  20 Lacs  |  25 Lacs  |  30 Lacs  |  35 Lacs"
+   ],
+   "prices": [
+    "1 Cr",
+    "1 crore",
+    "1.5 crore",
+    "1.75lakhs",
+    "10 lakhs",
+    "100 lakhs",
+    "11 lakhs",
+    "15 Lac",
+    "16.20 Lac",
+    "16.50 Lac",
+    "17.40 Lac",
+    "19.80 Lac",
+    "2 Cr",
+    "2.30 Cr",
+    "20 lakhs",
+    "21 lakhs",
+    "27.82 Lac",
+    "29 Lac",
+    "3 Cr",
+    "30 Lac",
+    "30 lakhs",
+    "31 lakhs",
+    "32 Lac",
+    "36.25 Lac",
+    "4 Cr"
+   ],
+   "coords": [],
+   "n_chars": 30999
+  },
+  {
+   "url": "https://www.realestateindia.com/hosur-property/residential-land-for-sale.htm",
+   "title": "Plots for sale in Hosur | Buy 623+ Residential Lands in Hosur",
+   "snippets": [
+    "| Plots for sale in Hosur | Buy 623+ Residential Lands in Hosur  |  Hosur  | Search from Over 2500 Cities - | All India | POPULAR CITIES | Delhi | Mumbai | Gurgaon | Noida | Bangalore | Ahmedabad | Navi Mumbai | Kolkata | Chennai | Pune | Greater Noida | Thane | Other CITIES | Agra | Bhiwadi | Bhubaneswar | Bhopal | Chandigarh |",
+    "nnai | Pune | Greater Noida | Thane | Other CITIES | Agra | Bhiwadi | Bhubaneswar | Bhopal | Chandigarh | Coimbatore | Dehradun | Faridabad | Ghaziabad | Haridwar | Hyderabad | Indore | Jaipur | Kochi | Lucknow | Ludhiana | Nashik | Nagpur | Surat | Vadodara |  Buy  | Property By Locality  | Property for Sale in Hosur | Property for Sale in Bagalur Road | Property for Sale in Shoolagiri | Property for Sale in Alasanatham Road | Property for Sale in Kothagondapalli | Property for Sale in Rayakottai Road | Property for Sale in Mathigiri | Property for Sale in Kelamangalam Road | Property fo",
+    "t Phase II | Property for Sale in Nallur | Property for Sale in Karapalli | Property for Sale in Gokul Nagar | Property for Sale in Sarjapur | Property for Sale in Avalapalli | Property for Sale in Anekal | View all Locality  | Property By Type  | Residential Plots for Sale in Hosur | House for Sale in Hosur | Agricultural Land for Sale in Hosur | Villa for Sale in Hosur | Flats for Sale in Hosur | Commercial Land for Sale in Hosur | Farm House for Sale in Hosur | Industrial Land for Sale in Hosur | Builder Floors for Sale in Hosur | Penthouse for Sale in",
+    "House for Sale in Hosur | Agricultural Land for Sale in Hosur | Villa for Sale in Hosur | Flats for Sale in Hosur | Commercial Land for Sale in Hosur | Farm House for Sale in Hosur | Industrial Land for Sale in Hosur | Builder Floors for Sale in Hosur | Penthouse for Sale in Hosur | Warehouse for Sale in Hosur | Commercial Shops for Sale in Hosur | Office Space for Sale in Hosur | Factory for Sale in Hosur | Guest House for Sale in Hosur  | Property By BHK  |  1 BHK Property for Sale in Hosur  |  2 BHK Property for Sale in Hosur  |  3 BHK Property for S",
+    "use for Sale in Hosur | Commercial Shops for Sale in Hosur | Office Space for Sale in Hosur | Factory for Sale in Hosur | Guest House for Sale in Hosur  | Property By BHK  |  1 BHK Property for Sale in Hosur  |  2 BHK Property for Sale in Hosur  |  3 BHK Property for Sale in Hosur  |  4 BHK Property for Sale in Hosur  |  5 BHK Property for Sale in Hosur  |  1 RK Property for Sale in Hosur  | Property By Budget  |  Property for Sale within 40 lakhs  |  Property for Sale within 50 lakhs  |  Property for Sale within 30 lakhs  |  Property for Sale within",
+    "perty for Sale within 20 lakhs  |  Property for Sale within 1 crore  |  Property for Sale within 3 crores  |  Property for Sale within 5 lakhs  |  Property for Sale within 10 lakhs  |  Property for Sale within 4 crores  |  Rent  | Property By Locality  | Property for Rent in Hosur | Property for Rent in Shoolagiri | Property for Rent in Sarjapur | Property for Rent in Bangalore Road | Property for Rent in Kelamangalam Road | Property for Rent in Mookondapalli | Property for Rent in Bagalur Road | Property for Rent in Karapalli | Property for Rent in A",
+    "tipalli | Property for Rent in Nehru Nagar Extension | Property for Rent in Perandapalli | Property for Rent in Avalapalli | Property for Rent in Gokul Nagar | Property for Rent in Chennathur | Property for Rent in Nallur  | Property By Type  | Warehouse / Godown for Rent in Hosur | Independent House for Rent in Hosur | Industrial Land for Rent in Hosur | Office Space for Rent in Hosur | Commercial Plots for Rent in Hosur | Flats / Apartments for Rent in Hosur | Showrooms for Rent in Hosur | Commercial Shops for Rent in Hosur | Residential Land / Plot",
+    "ouse for Rent in Hosur | Industrial Land for Rent in Hosur | Office Space for Rent in Hosur | Commercial Plots for Rent in Hosur | Flats / Apartments for Rent in Hosur | Showrooms for Rent in Hosur | Commercial Shops for Rent in Hosur | Residential Land / Plots for Rent in Hosur | Farm / Agricultural Land for Rent in Hosur | Factory for Rent in Hosur  | Property By BHK  |  2 BHK Property for Rent in Hosur  |  3 BHK Property for Rent in Hosur  |  Projects  | Projects in Hosur  | Projects in Hosur | Projects in Bagalur Road | Projects in Shoolagiri | Projec",
+    "jects in Denkanikottai Road | Projects in Perandapalli | Projects in Kempatti | Projects in Denkanikottai | Projects in Chennathur | Projects in Nallur | Projects in Thalli | Projects in Sipcot Phase I | Projects in Ring Road | Projects in Kelamangalam Road  |  Agents  | Agents in Hosur  | Real Estate Agents in Hosur | Real Estate Agents in Bagalur Road | Real Estate Agents in Shoolagiri | Real Estate Agents in Bangalore Road | Real Estate Agents in Denkanikottai | Real Estate Agents in Alasanatham Road | Real Estate Agents in Alasanatham | Real Estate Agen",
+    "Agents in Alasanatham | Real Estate Agents in Kelamangalam Road | Real Estate Agents in Thalli | Real Estate Agents in Kothagondapalli | Real Estate Agents in Ring Road | Real Estate Agents in Bathalapalli | Real Estate Agents in Denkanikottai Road | Real Estate Agents in Rayakottai Road | Real Estate Agents in Avalapalli | Real Estate Agents in Gokul Nagar | Real Estate Agents in Nallur | Real Estate Agents in Anekal | Real Estate Agents in NH 207 | Real Estate Agents in Mathigiri | Real Estate Agents in Karapalli  |  Services  | For Owner  | Post Proper",
+    "li  |  Services  | For Owner  | Post Property for Sale/Rent  | Property Promotion / Ads  | Dashboard / My Listings  | Submit Your Property Requirement  | For Agents  |  Property Leads New  |  Post Multiple Listings  |  Dashboard / My Listings  |  Subscription Packages  | Services in Hosur  | Architects in Hosur | Building Contractors in Hosur | Interior Decorators in Hosur | Property Consultants in Hosur | Real Estate Agents in Hosur | Builders in Hosur | Vaastu Consultant in Hosur  | Post Property Free  |  Help Center  |  Sales Enquiry  |  9:30AM to 6:00PM IST  |  +",
+    "a? Sign Up  |  Profile  |  My Dashboard  |  My Enquiry  |  Post Property  |  My Property  |  Property Leads New  |  Post Requirement  |  Advertise with us  |  Search by Property ID  |  Download App  | Buy  | Buy  | Rent  | PG  | Search By  |  Near Me Properties  |  Home  |  Property for Sale in Hosur  |  Residential Plots for sale in Hosur  | Plots for Sale in Hosur  | Explore 623+ verified residential plots for Sale in Hosur. These land options are ideal for personal home construction as well as long-term investment. Plot listings are available across well-kno"
+   ],
+   "prices": [
+    "1 Cr",
+    "1 crore",
+    "1.5 crore",
+    "10 lakhs",
+    "100 lakhs",
+    "11 lakhs",
+    "15 Lac",
+    "16.20 Lac",
+    "16.50 Lac",
+    "17.40 Lac",
+    "19.80 Lac",
+    "2 Cr",
+    "2.30 Cr",
+    "20 lakhs",
+    "21 lakhs",
+    "27.82 Lac",
+    "29 Lac",
+    "3 Cr",
+    "30 Lac",
+    "30 lakhs",
+    "31 lakhs",
+    "32 Lac",
+    "36.25 Lac",
+    "40 Lac",
+    "40 lakhs"
+   ],
+   "coords": [],
+   "n_chars": 34730
+  },
+  {
+   "url": "https://1acre.in/rera-approved-layouts/tamil-nadu",
+   "title": "RERA Approved Layouts in Tamil Nadu: 7,496 Plotted Projects | 1acre.in",
+   "snippets": [],
+   "prices": [
+    "₹1,500/ sq ft"
+   ],
+   "coords": [],
+   "n_chars": 1642
+  }
+ ]
+}
